@@ -2,7 +2,7 @@
 
 A small Python job feed. `jobfeed/feed.py` cleans `data/jobs.json` (325 fictional posts) into a fresher-only feed, and `app.py` serves it over HTTP.
 
-**Live API:** LIVE_URL_HERE/jobs?city=Pune&q=analyst  (interactive docs at `/docs`)
+**Live API:** https://job-feed-hiring-task.onrender.com/jobs?city=Pune&q=analyst  (interactive docs at `/docs`)
 
 ```bash
 pip install -r requirements.txt -r requirements-dev.txt
